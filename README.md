@@ -16,4 +16,5 @@ Sri Venkateshwara College of Engineering
 Data Driven Digital Twin Platform for Smart Warehouse Management
 
 ## Contact
-Email: priyaka0611@gmail.com
+Email: priyaka0611@gmail.com# student-portfolio
+My personal student portfolio
